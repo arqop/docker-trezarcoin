@@ -27,7 +27,6 @@ services:
         target: /home/trezarcoin/.trezarcoin
         bind:
           create_host_path: false
-    restart: unless-stopped
     healthcheck:
       test: ["CMD", "trezarcoin-cli", "-datadir=/home/trezarcoin/.trezarcoin", "-conf=/home/trezarcoin/.trezarcoin/trezarcoin.conf", "-rpcconnect=127.0.0.1", "-rpcport=17299", "getblockcount"]
       interval: 30s
