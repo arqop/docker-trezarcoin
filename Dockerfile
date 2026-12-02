@@ -66,7 +66,7 @@ RUN echo /usr/local/lib/trezarcoin > /etc/ld.so.conf.d/trezarcoin.conf \
     && ! grep -F 'not found' /tmp/linked-libraries \
     && rm /tmp/linked-libraries \
     && (HOME=/home/trezarcoin trezarcoind -? >/tmp/daemon-help 2>&1 || test $? -eq 1) \
-    && grep -qi 'Trezarcoin version' /tmp/daemon-help \
+    && grep -qi 'TrezarCoin Core Daemon version' /tmp/daemon-help \
     && rm /tmp/daemon-help
 ENV HOME=/home/trezarcoin
 WORKDIR /home/trezarcoin
