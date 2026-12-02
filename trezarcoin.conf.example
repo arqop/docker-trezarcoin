@@ -1,0 +1,6 @@
+# Copy to trezarcoin-data/trezarcoin.conf and replace both placeholders.
+server=1
+rpcuser=replace-with-a-unique-username
+rpcpassword=replace-with-a-long-random-password
+rpcport=17299
+rpcallowip=127.0.0.1
