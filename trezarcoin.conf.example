@@ -4,3 +4,5 @@ rpcuser=replace-with-a-unique-username
 rpcpassword=replace-with-a-long-random-password
 rpcport=17299
 rpcallowip=127.0.0.1
+rpcallowip=10.240.33.0/24
+rpcbind=127.0.0.1

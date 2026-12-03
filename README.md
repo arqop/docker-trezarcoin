@@ -1,5 +1,7 @@
 # Trezarcoin container
 
+[![Image build](https://github.com/arqop/docker-trezarcoin/actions/workflows/publish.yml/badge.svg)](https://github.com/arqop/docker-trezarcoin/actions/workflows/publish.yml)
+
 This repository builds Trezarcoin v2.1.3.0 from a pinned upstream source commit and publishes `ghcr.io/arqop/trezarcoin`. The image targets Linux amd64, includes `trezarcoind` and `trezarcoin-cli`, and runs as UID/GID 10001 with `/home/trezarcoin` as its home directory.
 
 The image compiles upstream commit `b9406c47cc0797b7bc5e4465660b822e47315bd0` from the `v2.1.3.0` release. It verifies the source archive SHA-256 and builds the Berkeley DB 4.8.30.NC wallet library from its checksum-pinned upstream archive. The Ubuntu 16.04 builder supports this legacy dependency set; the runtime is Debian Bookworm.
