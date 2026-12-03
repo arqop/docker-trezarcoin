@@ -2,7 +2,7 @@ services:
   trezarcoin:
     networks:
       - trezarcoin_rpc_backend
-    image: ghcr.io/arqop/trezarcoin:v2.1.3.0
+    image: ghcr.io/arqop/trezarcoin:v2.1.3.0-arqop1
     platform: linux/amd64
     restart: unless-stopped
     stop_grace_period: 2m
